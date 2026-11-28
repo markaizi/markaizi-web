@@ -4,6 +4,7 @@ import { SEKTOR_PAGES } from "@/lib/sektor-pages";
 import { ANKARA_ILCELER, KAFE_DISTRICT_PAGES, KAFE_HUB } from "@/lib/kafe-pages";
 import { VIDEOS, YOUTUBE_CHANNEL_URL } from "@/lib/video-data";
 import { UZMAN_PAGES } from "@/lib/uzman-pages";
+import { YAYINDAKI_VAKALAR, vakaPath } from "@/lib/vaka-data";
 
 // llms.txt (https://llmstxt.org) — yapay zeka asistanlarının siteyi hızlıca
 // anlaması için özet dizin. Build sırasında site verisinden üretilir: yeni blog
@@ -88,6 +89,8 @@ function build(): string {
 
   lines.push("## Vaka Çalışmaları", "");
   lines.push(link("Alitel Mobilya Vaka Çalışması", "/vaka-calismalari/alitel-mobilya", "7 yıllık iş birliği; Alitel Mobilya her yıl İstikbal bayileri arasında Türkiye ciro birinciliğini aldı (Türkiye'nin en büyük ve en hızlı büyüyen İstikbal bayilerinden). 10 milyon TL üzeri yönetilen reklam bütçesi; ana kanal Google reklamları."));
+  lines.push(link("Tüm Vaka Çalışmaları", "/vaka-calismalari", "markaizi'nin müşteri izniyle paylaştığı gerçek iş birlikleri (İstikbal, Doğtaş ve Kelebek bayileri dahil)."));
+  for (const v of YAYINDAKI_VAKALAR.filter((x) => !x.customPage)) lines.push(link(`${v.firma} Vaka Çalışması (${v.marka} bayisi, ${v.sehir})`, vakaPath(v), v.ozet));
   lines.push("");
 
   lines.push("## YouTube Videoları", "");

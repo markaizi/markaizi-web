@@ -3,6 +3,7 @@ import { BLOG_POSTS } from "@/lib/blog-data";
 import { ALL_MOBILYA_PAGES } from "@/lib/mobilya-pages";
 import { KAFE_DISTRICT_PAGES, KAFE_HUB } from "@/lib/kafe-pages";
 import { SEKTOR_PAGES } from "@/lib/sektor-pages";
+import { YAYINDAKI_VAKALAR, vakaPath } from "@/lib/vaka-data";
 import { VIDEOS, videoThumbAbs, ytEmbed } from "@/lib/video-data";
 
 const BASE = "https://markaizi.com.tr";
@@ -69,7 +70,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: p.kind === "hizmet" ? 0.85 : 0.8,
     })),
-    { url: `${BASE}/vaka-calismalari/alitel-mobilya`, lastModified: SITE_UPDATED, changeFrequency: "monthly" as const, priority: 0.85 },
+    { url: `${BASE}/vaka-calismalari`, lastModified: new Date("2026-11-29"), changeFrequency: "monthly" as const, priority: 0.8 },
+    { url: `${BASE}/vaka-calismalari/alitel-mobilya`, lastModified: new Date("2026-11-29"), changeFrequency: "monthly" as const, priority: 0.85 },
+    ...YAYINDAKI_VAKALAR.filter((v) => !v.customPage).map((v) => ({
+      url: `${BASE}${vakaPath(v)}`,
+      lastModified: new Date(v.dateModified ?? v.datePublished),
+      changeFrequency: "monthly" as const,
+      priority: 0.85,
+    })),
   ];
 
   const kafe_pages: MetadataRoute.Sitemap = [

@@ -92,6 +92,10 @@ Veri: `src/lib/founder.ts` (kişisel hesaplar `sameAs` listesine eklenecek).
 Uzman sayfaları (v4.2.0): `/ankara-sosyal-medya-uzmani`, `/ankara-meta-reklam-uzmani`, `/ankara-dijital-pazarlama-uzmani`
 (`src/lib/uzman-pages.ts`, `UzmanLanding`). Site dışı plan: `docs/kisisel-marka-gorunurluk-plani.md`.
 
+### Vaka çalışmaları (`/vaka-calismalari`)
+Veri: `src/lib/vaka-data.ts`. Yayında: Alitel (kendi sayfası). Taslak: Doğtaş bayisi, Kelebek bayisi (`published: false`, bilgiler bekleniyor).
+IndexNow: `npm run indexnow` (deploy sonrası).
+
 ### Blog (`/blog`) — 28 yazı
 Genel: Instagram algoritması, Google Ads bütçe, Meta ROAS, TikTok, yapay zeka içerik, Core Web Vitals.
 Mobilya: reklam nasıl verilir, Instagram, Siteler'de müşteri çekme, yerel SEO, Ankara sosyal medya büyüme,

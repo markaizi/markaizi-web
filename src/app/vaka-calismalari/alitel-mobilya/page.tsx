@@ -6,7 +6,8 @@ import WhatsApp from "@/components/WhatsApp";
 import ServiceFAQ, { FAQItem } from "@/components/ServiceFAQ";
 import Breadcrumb from "@/components/Breadcrumb";
 import JsonLd from "@/components/JsonLd";
-import { breadcrumbJsonLd, SITE_URL, OG_IMAGES } from "@/lib/seo";
+import { breadcrumbJsonLd, SITE_URL, ORG_ID, OG_IMAGES } from "@/lib/seo";
+import { founderRef } from "@/lib/founder";
 
 const PATH = "/vaka-calismalari/alitel-mobilya";
 const TITLE = "Alitel Mobilya Vaka Çalışması — 7 Yıllık Dijital Reklam Ortaklığı | markaizi";
@@ -55,10 +56,10 @@ const articleJsonLd = {
   url: `${SITE_URL}${PATH}`,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   datePublished: "2026-09-26",
-  dateModified: "2026-09-26",
-  author: { "@type": "Organization", name: "markaizi Dijital Reklam Ajansı", url: SITE_URL },
-  publisher: { "@type": "Organization", name: "markaizi", logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.svg` } },
-  about: { "@type": "Organization", name: "Alitel Mobilya" },
+  dateModified: "2026-11-29",
+  author: founderRef,
+  publisher: { "@type": "Organization", "@id": ORG_ID, name: "markaizi", logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.svg` } },
+  about: { "@type": "Organization", name: "Alitel Mobilya", description: "İstikbal bayisi, Ankara" },
 };
 
 const faqJsonLd = {
@@ -69,7 +70,7 @@ const faqJsonLd = {
 
 const breadcrumb = breadcrumbJsonLd([
   { name: "Ana Sayfa", path: "/" },
-  { name: "Mobilya Reklam Ajansı", path: "/mobilya-reklam-ajansi" },
+  { name: "Vaka Çalışmaları", path: "/vaka-calismalari" },
   { name: "Alitel Mobilya Vaka Çalışması", path: PATH },
 ]);
 
@@ -133,7 +134,7 @@ export default function AlitelVakaPage() {
               <Breadcrumb
                 items={[
                   { name: "Ana Sayfa", path: "/" },
-                  { name: "Mobilya Reklam Ajansı", path: "/mobilya-reklam-ajansi" },
+                  { name: "Vaka Çalışmaları", path: "/vaka-calismalari" },
                   { name: "Alitel Mobilya Vaka Çalışması" },
                 ]}
               />
