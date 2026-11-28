@@ -2,13 +2,34 @@
 
 > **Bu dosya araçlar arası devir-teslim defteridir.** En üstteki sürüm = en son durum.
 > Kurallar ve şablon: [`AGENTS.md`](./AGENTS.md). Eski sürümler silinmez.
-> Güncel sürüm: **v4.1.0** (`package.json` ile aynı olmalı).
+> Güncel sürüm: **v4.2.0** (`package.json` ile aynı olmalı).
 
 ---
 
 > **Gizlilik notu (v3.10.0):** Bu repo herkese açıktır. Müşteri ücretleri, tahsilat tutarları, kişisel finans ve kişi adları
 > bu dosyaya **yazılmaz**. Rakamlı / isimli ayrıntılar yerelde, git'e girmeyen `docs/ozel/` klasöründe tutulur
 > (ör. `docs/ozel/CHANGELOG-OZEL-2026-11-23.md`); tek seferlik veri scriptleri `scripts/ozel/` altındadır.
+
+## v4.2.0 — 29 Kasım 2026 — Kişisel marka: Samet Sağlam uzman sayfaları ve kişi şeması
+**Araç:** Claude Code (Opus 5.5)  **Tür:** MINOR
+Amaç: "Ankara sosyal medya uzmanı / Meta reklam uzmanı / dijital pazarlamacı" sorgularında Google ve yapay zekâ
+asistanlarının markaizi — Samet Sağlam'ı göstermesi. Araştırma ve site dışı plan: `docs/kisisel-marka-gorunurluk-plani.md`.
+### Yapılanlar
+- `src/lib/founder.ts`: Person şemasına `hasOccupation` (3 rol, Ankara), `disambiguatingDescription` (ad karışıklığı),
+  `worksFor` → `ORG_ID`, adres, `givenName/familyName`, `image` alanı (fotoğraf gelince doldurulacak).
+- Yeni sayfalar (ortak bileşen `UzmanLanding`, veri `src/lib/uzman-pages.ts`): `/ankara-sosyal-medya-uzmani`,
+  `/ankara-meta-reklam-uzmani`, `/ankara-dijital-pazarlama-uzmani` — WebPage+Service, FAQPage, Breadcrumb şemaları.
+- `/samet-saglam`: yeni title/description, "Kısaca Samet Sağlam" bilgi kutusu, SSS (FAQPage), uzman sayfası bağlantıları.
+- `llms.txt` kurucu bölümü (roller, doğrulanabilir olgular, ad ayırt etme notu, uzman sayfaları), site haritası, footer.
+- "En iyi" gibi doğrulanamayan üstünlük iddiası bilerek yazılmadı.
+### Doğrulama
+- `tsc --noEmit` temiz; değişen dosyalarda eslint 0 hata. Geliştirme sunucusunda dört sayfa açıldı; şemalar, llms.txt
+  ve sitemap kontrol edildi, konsolda hata yok.
+### Yarım kalanlar / Sıradaki (Samet)
+- Fotoğraf + kişisel LinkedIn/Instagram → `FOUNDER.image` / `FOUNDER.sameAs`; Armut, Semrush, Sortlist, Clutch profilleri;
+  Search Console'a 4 sayfa. Ayrıntı plan dosyasında.
+
+---
 
 ## v4.1.0 — 26 Kasım 2026 — Asistan alacakları düzeltebiliyor (tutar, vade, müşteri görünürlüğü, firma ücreti)
 **Araç:** Claude Code (Opus 5.5)  **Tür:** MINOR
