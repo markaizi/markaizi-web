@@ -1047,6 +1047,12 @@ export const MOBILYA_BAYI: LandingContent = {
         "Bu başarının ana unsurları Alitel'in kendi ürün ve hizmet anlayışı ile satış ekibidir; biz dijital kanallardan destek olan taraf olduk. Ama bir bayinin dijitalde nasıl uzun soluklu ve ölçülebilir biçimde büyüyebileceğine dair elimizdeki en somut örnek bu.",
       ],
     },
+    {
+      h2: "Doğtaş ve Kelebek Bayileriyle Çalışmalarımız",
+      paragraphs: [
+        "Ankara'da bir Doğtaş bayisi ve bir Kelebek Mobilya bayisiyle bir yıldır çalışıyoruz. İkisinde de Meta reklamlarını, sosyal medya yönetimini ve showroom'da yerinde çekimi tek bir aylık plan içinde yürütüyoruz: çektiğimiz içerik hem hesapta paylaşılıyor hem de reklamın kreatifi oluyor. Ayrıntılar vaka çalışmalarımızda.",
+      ],
+    },
   ],
   faq: [
     {
@@ -1073,6 +1079,8 @@ export const MOBILYA_BAYI: LandingContent = {
   related: [
     MAIN,
     CASE,
+    { href: "/vaka-calismalari/ankara-dogtas-bayisi", label: "Doğtaş Bayisi Vaka Çalışması" },
+    { href: "/vaka-calismalari/ankara-kelebek-bayisi", label: "Kelebek Bayisi Vaka Çalışması" },
     { href: "/mobilya-google-reklamlari", label: "Mobilya Google Reklamları" },
     { href: "/hizmetler/donusum-takibi-kurulumu", label: "Dönüşüm Takibi Kurulumu" },
   ],

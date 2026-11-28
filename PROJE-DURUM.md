@@ -93,7 +93,7 @@ Uzman sayfaları (v4.2.0): `/ankara-sosyal-medya-uzmani`, `/ankara-meta-reklam-u
 (`src/lib/uzman-pages.ts`, `UzmanLanding`). Site dışı plan: `docs/kisisel-marka-gorunurluk-plani.md`.
 
 ### Vaka çalışmaları (`/vaka-calismalari`)
-Veri: `src/lib/vaka-data.ts`. Yayında: Alitel (kendi sayfası). Taslak: Doğtaş bayisi, Kelebek bayisi (`published: false`, bilgiler bekleniyor).
+Veri: `src/lib/vaka-data.ts`. Yayında: Alitel (kendi sayfası), Ankara Doğtaş bayisi, Ankara Kelebek bayisi (1 yıl; Meta + sosyal medya + çekim; isimsiz, rakamsız).
 IndexNow: `npm run indexnow` (deploy sonrası).
 
 ### Blog (`/blog`) — 28 yazı

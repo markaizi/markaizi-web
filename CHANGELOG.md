@@ -2,13 +2,27 @@
 
 > **Bu dosya araçlar arası devir-teslim defteridir.** En üstteki sürüm = en son durum.
 > Kurallar ve şablon: [`AGENTS.md`](./AGENTS.md). Eski sürümler silinmez.
-> Güncel sürüm: **v4.3.0** (`package.json` ile aynı olmalı).
+> Güncel sürüm: **v4.3.1** (`package.json` ile aynı olmalı).
 
 ---
 
 > **Gizlilik notu (v3.10.0):** Bu repo herkese açıktır. Müşteri ücretleri, tahsilat tutarları, kişisel finans ve kişi adları
 > bu dosyaya **yazılmaz**. Rakamlı / isimli ayrıntılar yerelde, git'e girmeyen `docs/ozel/` klasöründe tutulur
 > (ör. `docs/ozel/CHANGELOG-OZEL-2026-11-23.md`); tek seferlik veri scriptleri `scripts/ozel/` altındadır.
+
+## v4.3.1 — 29 Kasım 2026 — Doğtaş ve Kelebek bayisi vakaları yayında
+**Araç:** Claude Code (Opus 5.5)  **Tür:** PATCH (içerik)
+### Yapılanlar
+- Samet'in bilgisiyle (29 Kas): ikisi de Ankara'da, 1 yıldır; Meta reklamları + sosyal medya yönetimi + çekim/içerik üretimi;
+  firma adları yazılmıyor, rakam paylaşılmıyor. Vakalar `published: true`:
+  `/vaka-calismalari/ankara-dogtas-bayisi`, `/vaka-calismalari/ankara-kelebek-bayisi`. Sonuç/rakam iddiası yok.
+- `/mobilya-bayi-reklam-ajansi`: "Doğtaş ve Kelebek Bayileriyle Çalışmalarımız" bölümü ve iki vakaya bağlantı.
+### Doğrulama
+- `tsc`, eslint temiz; dev sunucusunda iki vaka 200, şemalar (Article, FAQPage, Breadcrumb), liste, bayi sayfası ve sitemap kontrol edildi.
+### Sıradaki
+- Gerçek bir rakam (mesaj başı maliyet, ziyaret artışı vb.) gelirse `stats`'a eklenir; firma adı izni çıkarsa `firma` güncellenir.
+
+---
 
 ## v4.3.0 — 29 Kasım 2026 — Vaka altyapısı (Doğtaş/Kelebek taslakları), /vaka-calismalari, IndexNow
 **Araç:** Claude Code (Opus 5.5)  **Tür:** MINOR

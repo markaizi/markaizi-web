@@ -54,78 +54,118 @@ export const VAKALAR: Vaka[] = [
     faq: [],
   },
 
-  // ─────────────────────────────────────────────────────────────────────────────
-  // TASLAK — Samet'ten gelecek bilgiler: bayi firma adı, şehir, kaç yıldır, hizmetler, gerçek sonuçlar.
-  // ─────────────────────────────────────────────────────────────────────────────
+  // Samet'in 29 Kasım 2026 bilgisi: ikisi de Ankara'da, 1 yıldır; Meta reklamları + sosyal medya yönetimi +
+  // çekim/içerik üretimi. Firma adları yazılmıyor (Samet'in tercihi). Rakam yok — rakam gelirse stats'a eklenir.
   {
-    slug: "dogtas-bayi", // firma adı gelince ör. "xyz-mobilya-dogtas"
-    published: false,
-    firma: "TODO Firma Adı", // ör. "XYZ Mobilya"
+    slug: "ankara-dogtas-bayisi",
+    published: true,
+    firma: "Ankara'daki Doğtaş Bayisi",
     marka: "Doğtaş",
-    sehir: "TODO Şehir",
-    kisaBaslik: "Doğtaş Bayisinde Yerel Dijital Büyüme",
-    ozet: "TODO — gerçek sonuçla tek cümle (ör. 'X yıldır Meta ve Google reklamları; mağaza ziyaretleri ve mesajlarda ölçülebilir artış').",
+    sehir: "Ankara",
+    kisaBaslik: "Meta Reklamları, Sosyal Medya ve Çekimle 1 Yıl",
+    ozet: "Ankara'daki bir Doğtaş bayisiyle 1 yıldır çalışıyoruz: Meta reklamları, sosyal medya yönetimi ve mağazada çekim tek planda.",
     datePublished: "2026-11-29",
     stats: [
-      // Yalnızca gerçek rakamlar: { value: "3 Yıl", label: "Kesintisiz iş birliği" }, ...
+      { value: "1 Yıl", label: "Kesintisiz iş birliği" },
+      { value: "Meta", label: "Ana reklam kanalı (Instagram ve Facebook)" },
+      { value: "Sosyal Medya", label: "Hesap ve içerik yönetimi" },
+      { value: "Yerinde Çekim", label: "Showroom, ürün ve Reels içerikleri" },
     ],
-    hizmetler: [], // ör. ["Meta reklamları", "Google reklamları", "Sosyal medya yönetimi", "Ürün çekimi"]
+    hizmetler: ["Meta reklamları", "Sosyal medya yönetimi", "Çekim ve içerik üretimi"],
     sections: [
       {
-        h2: "Kısaca Ne Oldu?",
+        h2: "Kısaca",
         paragraphs: [
-          "TODO — firma, şehir, iş birliği süresi ve öne çıkan gerçek sonuç (2-3 cümle).",
+          "Ankara'daki bir Doğtaş bayisiyle bir yıldır birlikte çalışıyoruz. Bayinin Instagram ve Facebook hesaplarını yönetiyor, Meta reklamlarını kuruyor ve yönetiyor, içerikleri de mağazada kendimiz çekiyoruz. Üç işi ayrı ayrı değil, tek bir plan içinde yürütüyoruz: çektiğimiz içerik hem hesapta paylaşılıyor hem de reklamın kreatifi oluyor.",
+          "Bayinin satış verilerini bu sayfada paylaşmıyoruz. Bu sayfa, bir mobilya bayisinde dijital çalışmanın nasıl kurulduğunu anlatıyor.",
         ],
       },
       {
-        h2: "Başlangıçtaki Durum",
+        h2: "Bayi Pazarlaması Neden Farklı?",
         paragraphs: [
-          "TODO — çalışmaya başlamadan önceki sorun: ör. reklamdan mesaj geliyor ama mağazaya dönmüyordu / Doğtaş'ın ulusal kampanyaları yerelde satışa çevrilemiyordu / sosyal medya düzensizdi.",
+          "Doğtaş gibi ulusal bir markanın bayisinde ürün, görsel kimlik ve kampanya takvimi büyük ölçüde ana markadan gelir. Marka Türkiye genelinde tanınırlığı zaten sağlar; bayinin dijitaldeki işi bu tanınırlığı kendi bölgesindeki müşteriye, mesaja ve mağaza ziyaretine çevirmektir. Müşteri Doğtaş'ı tanır ama hangi mağazaya gideceğine Instagram'da gördüğü yakın ve güvenilir bayiye bakarak karar verir.",
+          "Bu yüzden çalışmayı \"markayı tanıtmak\" üzerine değil, \"bu mağazayı tanıtmak\" üzerine kurduk: mağazanın kendisi, ekibi, showroom'daki gerçek ürünler ve Ankara'daki müşteriye yakınlık.",
         ],
       },
       {
-        h2: "Ne Yaptık?",
+        h2: "Ne Yapıyoruz?",
         paragraphs: [
-          "Doğtaş gibi ulusal bir markanın bayisinde dijital pazarlama, bağımsız bir mağazadan farklı yürür: ürün, görsel kimlik ve kampanya takvimi ana markadan gelir; bayinin işi bu gücü kendi bölgesindeki müşteriye ve mağaza ziyaretine çevirmektir. Çalışmayı bu ayrım üzerine kurduk.",
+          "Her ay içerik planı, çekim günü, paylaşım ve reklam aynı takvimde ilerliyor. Ana markanın kampanya dönemlerinde içerik ve reklam bütçesi bu kampanyalara yoğunlaşıyor; arada mağazanın kendi ürün ve hizmet içerikleri öne çıkıyor.",
         ],
+        bullets: [
+          "Showroom'da yerinde çekim: ürün tanıtımları, takım ve oda düzenleri, Reels formatında kısa videolar",
+          "Sosyal medya yönetimi: içerik planı, paylaşım, öne çıkanlar ve profil düzeni",
+          "Meta reklamları: Ankara'daki potansiyel müşteriye yönelik mesaj ve mağaza ziyareti odaklı kampanyalar",
+          "Çalışan içeriğin reklama dönüştürülmesi: organik olarak iyi performans gösteren video reklam kreatifi olur",
+          "Ana markanın görsel kimliğine ve kampanya kurallarına uyum",
+        ],
+      },
+      {
+        h2: "Bayi Çalışmasında İlkelerimiz",
+        paragraphs: ["Bu ilkeler, çalıştığımız tüm mobilya bayilerinde aynı."],
         bullets: BAYI_ILKELERI,
-      },
-      {
-        h2: "Sonuçlar",
-        paragraphs: ["TODO — yalnızca gerçek ve paylaşılmasına izin verilen sonuçlar."],
       },
     ],
     faq: [
-      { q: "markaizi Doğtaş'ın resmi ajansı mı?", a: "Hayır. markaizi, Doğtaş bayileriyle bağımsız bir dijital reklam ajansı olarak çalışır ve kampanyaları markanın kurallarına uygun şekilde kurar." },
-      { q: "Doğtaş bayileri için ne tür reklamlar çalışıyor?", a: "Bayinin bölgesine odaklanan Meta (Instagram ve Facebook) ve Google reklamları; özellikle ana markanın kampanya dönemlerinde yerel mağaza ziyaretine ve mesaja yönelik kampanyalar. En doğru karışım bayinin şehri, rekabeti ve bütçesine göre belirlenir." },
-      { q: "Aynı sonuçlar benim mağazam için garanti mi?", a: "Hayır. Her bayinin bölgesi, rekabeti ve satış ekibi farklıdır; hiçbir ajans belirli bir sonucu garanti edemez. Bu vaka, düzenli ve ölçüm odaklı bir çalışmanın örneğidir." },
+      { q: "markaizi Doğtaş'ın resmi ajansı mı?", a: "Hayır. markaizi, Ankara'daki bir Doğtaş bayisiyle bağımsız bir dijital reklam ajansı olarak çalışır; kampanyaları markanın kurallarına uygun şekilde kurar." },
+      { q: "Bu bayiye hangi hizmetleri veriyorsunuz?", a: "Meta (Instagram ve Facebook) reklamları, sosyal medya yönetimi ve mağazada yerinde çekim ile içerik üretimi. Üçü aynı aylık plan içinde yürür." },
+      { q: "Doğtaş bayileri için ne tür içerikler çalışıyor?", a: "Mağazanın kendisini gösteren, gerçek ürünlerin showroom'da çekildiği kısa videolar; ana markanın kampanya dönemlerine bağlanan içerikler ve müşterinin mağazaya nasıl ulaşacağını netleştiren paylaşımlar. En doğru karışım bayinin bölgesine ve müşterisine göre belirlenir." },
+      { q: "Aynı sonuçlar benim mağazam için garanti mi?", a: "Hayır. Her bayinin bölgesi, rekabeti ve satış ekibi farklıdır; hiçbir ajans belirli bir sonucu garanti edemez." },
     ],
   },
   {
-    slug: "kelebek-bayi",
-    published: false,
-    firma: "TODO Firma Adı",
+    slug: "ankara-kelebek-bayisi",
+    published: true,
+    firma: "Ankara'daki Kelebek Mobilya Bayisi",
     marka: "Kelebek",
-    sehir: "TODO Şehir",
-    kisaBaslik: "Kelebek Mobilya Bayisinde Dijital Pazarlama",
-    ozet: "TODO — gerçek sonuçla tek cümle.",
+    sehir: "Ankara",
+    kisaBaslik: "Köklü Bir Markanın Bayisinde 1 Yıllık Dijital Çalışma",
+    ozet: "Ankara'daki bir Kelebek Mobilya bayisiyle 1 yıldır: Meta reklamları, sosyal medya yönetimi ve showroom çekimiyle yerel müşteriye ulaşma.",
     datePublished: "2026-11-29",
-    stats: [],
-    hizmetler: [],
+    stats: [
+      { value: "1 Yıl", label: "Kesintisiz iş birliği" },
+      { value: "Meta", label: "Ana reklam kanalı (Instagram ve Facebook)" },
+      { value: "Sosyal Medya", label: "Hesap ve içerik yönetimi" },
+      { value: "Yerinde Çekim", label: "Showroom ve ürün içerikleri" },
+    ],
+    hizmetler: ["Meta reklamları", "Sosyal medya yönetimi", "Çekim ve içerik üretimi"],
     sections: [
-      { h2: "Kısaca Ne Oldu?", paragraphs: ["TODO — firma, şehir, süre, öne çıkan gerçek sonuç."] },
-      { h2: "Başlangıçtaki Durum", paragraphs: ["TODO — başlangıçtaki sorun."] },
       {
-        h2: "Ne Yaptık?",
+        h2: "Kısaca",
         paragraphs: [
-          "Kelebek Mobilya, Türkiye'nin köklü mobilya markalarından biri; bayisinde dijital pazarlamanın işi, bu tanınırlığı bayinin kendi bölgesinde mağaza ziyaretine ve satışa çevirmektir. Çalışmayı ana markanın kuralları ve kampanya takvimi içinde, yerel müşteriye odaklanarak kurduk.",
+          "Ankara'daki bir Kelebek Mobilya bayisiyle bir yıldır birlikte çalışıyoruz. Sosyal medya hesaplarını yönetiyor, Meta reklamlarını yürütüyor ve showroom'da içerik çekiyoruz.",
+          "Bayinin satış verilerini bu sayfada paylaşmıyoruz. Bu sayfa, köklü bir markanın bayisinde dijital çalışmanın nasıl kurgulandığını anlatıyor.",
         ],
+      },
+      {
+        h2: "Köklü Bir Markanın Bayisinde Dijitalin Rolü",
+        paragraphs: [
+          "Kelebek, 1935'ten bu yana Türkiye'nin en köklü mobilya markalarından biri. Bu köklülük güven sağlar; ama dijitalde müşterinin karşısına çıkan şey markanın geçmişi değil, Instagram'da gördüğü ürün ve mağazadır. Bayinin dijital işi, markanın güvenini bugünün müşterisine bugünün formatıyla, yani kısa video ve gerçek showroom görüntüsüyle anlatmaktır.",
+          "Bu nedenle içerikleri katalog görselinden çok, mağazada çekilmiş gerçek ürün görüntülerine dayandırıyoruz: müşteri ürünü kendi gözüyle görecekmiş gibi görmeli, sonra mağazaya gelmeli.",
+        ],
+      },
+      {
+        h2: "Ne Yapıyoruz?",
+        paragraphs: [
+          "Aylık içerik planı ile çekim, paylaşım ve reklam birlikte planlanıyor. Reklamlar bayinin hizmet verdiği Ankara bölgesine odaklanıyor; ana markanın kampanya dönemlerinde içerik ve bütçe bu dönemlere yoğunlaşıyor.",
+        ],
+        bullets: [
+          "Showroom çekimi: ürün detayları, oda düzenleri ve kısa tanıtım videoları",
+          "Sosyal medya yönetimi: içerik planı, düzenli paylaşım ve profil düzeni",
+          "Meta reklamları: Ankara'daki ev kuran, taşınan ve yenileme yapan müşteriye yönelik mesaj ve ziyaret kampanyaları",
+          "Kreatif testi: farklı video ve görsellerin reklamda denenmesi, çalışanın büyütülmesi",
+          "Kelebek'in görsel kimliğine ve kampanya kurallarına uyum",
+        ],
+      },
+      {
+        h2: "Bayi Çalışmasında İlkelerimiz",
+        paragraphs: ["Bu ilkeler, çalıştığımız tüm mobilya bayilerinde aynı."],
         bullets: BAYI_ILKELERI,
       },
-      { h2: "Sonuçlar", paragraphs: ["TODO — yalnızca gerçek ve izinli sonuçlar."] },
     ],
     faq: [
-      { q: "markaizi Kelebek Mobilya'nın resmi ajansı mı?", a: "Hayır. markaizi, Kelebek bayileriyle bağımsız bir dijital reklam ajansı olarak çalışır ve kampanyaları markanın kurallarına uygun şekilde kurar." },
+      { q: "markaizi Kelebek Mobilya'nın resmi ajansı mı?", a: "Hayır. markaizi, Ankara'daki bir Kelebek Mobilya bayisiyle bağımsız bir dijital reklam ajansı olarak çalışır; kampanyaları markanın kurallarına uygun şekilde kurar." },
+      { q: "Bu bayiye hangi hizmetleri veriyorsunuz?", a: "Meta (Instagram ve Facebook) reklamları, sosyal medya yönetimi ve showroom'da çekim ile içerik üretimi." },
       { q: "Aynı sonuçlar benim mağazam için garanti mi?", a: "Hayır. Her bayinin bölgesi, rekabeti ve satış ekibi farklıdır; hiçbir ajans belirli bir sonucu garanti edemez." },
     ],
   },
