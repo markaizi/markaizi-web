@@ -70,6 +70,9 @@ export default function Footer() {
               links={[
                 { label: "Hakkımızda", href: "/#hakkimizda" },
                 { label: "Kurucumuz: Samet Sağlam", href: "/samet-saglam" },
+                { label: "Ankara Sosyal Medya Uzmanı", href: "/ankara-sosyal-medya-uzmani" },
+                { label: "Ankara Meta Reklam Uzmanı", href: "/ankara-meta-reklam-uzmani" },
+                { label: "Ankara Dijital Pazarlama Uzmanı", href: "/ankara-dijital-pazarlama-uzmani" },
                 { label: "Portföy",    href: "/#portfolio" },
                 { label: "İletişim",   href: "/#iletisim" },
                 { label: "Blog",       href: "/blog" },

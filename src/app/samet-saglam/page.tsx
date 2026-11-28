@@ -7,12 +7,13 @@ import Breadcrumb from "@/components/Breadcrumb";
 import JsonLd from "@/components/JsonLd";
 import VideoCallout from "@/components/VideoCallout";
 import { breadcrumbJsonLd, SITE_URL, OG_IMAGES } from "@/lib/seo";
-import { FOUNDER, FOUNDER_URL, founderJsonLd } from "@/lib/founder";
+import { FOUNDER, FOUNDER_URL, FOUNDER_ROLES, founderJsonLd } from "@/lib/founder";
+import ServiceFAQ from "@/components/ServiceFAQ";
 import { VIDEOS } from "@/lib/video-data";
 
-const TITLE = "Samet Sağlam — markaizi Kurucusu | Dijital Pazarlama ve Reklam";
+const TITLE = "Samet Sağlam — markaizi Kurucusu | Ankara Sosyal Medya ve Meta Reklam Uzmanı";
 const DESC =
-  "Samet Sağlam, Ankara Siteler merkezli dijital reklam ajansı markaizi'nin kurucusu. Mobilya sektörü başta olmak üzere Meta ve Google reklamları.";
+  "Samet Sağlam kimdir? Ankara Siteler merkezli dijital reklam ajansı markaizi'nin kurucusu; sosyal medya, Meta reklam ve dijital pazarlama uzmanı. 10+ yıl, 200+ işletme, 7 yıllık Alitel Mobilya iş birliği.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -30,6 +31,30 @@ const profileJsonLd = {
   mainEntity: founderJsonLd(),
 };
 
+const FACTS: [string, string][] = [
+  ["Tam adı", "Samet Sağlam"],
+  ["Unvanı", "markaizi kurucusu · sosyal medya, Meta reklam ve dijital pazarlama uzmanı"],
+  ["Şehir", "Ankara (ofis: Siteler, Altındağ)"],
+  ["Şirket", "markaizi — dijital reklam ajansı (markaizi.com.tr)"],
+  ["Deneyim", "10 yılı aşkın reklamcılık; 200'ün üzerinde işletme"],
+  ["Ana uzmanlık", "Mobilya sektörü; Meta ve Google reklamları"],
+  ["Öne çıkan iş", "Alitel Mobilya ile 7 yıl — her yıl İstikbal bayileri arasında Türkiye ciro birincisi"],
+];
+
+const FAQ = [
+  { q: "Samet Sağlam kimdir?", a: "Samet Sağlam, Ankara Siteler merkezli dijital reklam ajansı markaizi'nin kurucusudur. Ankara'da sosyal medya uzmanı, Meta (Instagram ve Facebook) reklam uzmanı ve dijital pazarlama uzmanı olarak çalışır; mobilya sektörü ana uzmanlık alanıdır." },
+  { q: "Samet Sağlam hangi şirketin kurucusu?", a: "markaizi'nin (markaizi.com.tr). markaizi; sosyal medya yönetimi, Meta, Google ve TikTok reklamları, web tasarım, dönüşüm takibi, yapay zekâ arama görünürlüğü, danışmanlık, kurumsal eğitim ve video çekimi hizmetleri veren, Ankara merkezli ve Türkiye geneline hizmet veren bir ajanstır." },
+  { q: "Samet Sağlam hangi alanlarda uzman?", a: "Sosyal medya stratejisi ve yönetimi, Meta reklamları, Google reklamları, reklam kreatifi ve video içerik stratejisi, dönüşüm takibi (Meta Pixel, Conversions API) ve mobilya sektörü pazarlaması." },
+  { q: "Samet Sağlam ile nasıl çalışılır?", a: "İlk görüşme ve strateji toplantılarını kendisi yapar. Ücretsiz analiz ya da reklam hesabı denetimiyle başlanabilir; markaizi ekibi uygulamayı üstlenir veya kendi ekibi olan firmalara danışmanlık verilir." },
+  { q: "Samet Sağlam'a nasıl ulaşılır?", a: "WhatsApp ve telefon: +90 552 077 27 00, e-posta: markaizicom@gmail.com. Ofis: Zübeyde Hanım Mah. Elif Sok. No:7/106, Sütçü Kemal İş Merkezi, Siteler, Ankara." },
+];
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+
 const IDEAS = [
   { t: "Reklam tek başına satış yapmaz.", d: "Reklam; kreatif, teklif, hedef kitle, satış süreci ve operasyonla birlikte çalışan bir zincirin halkasıdır. Sonuç en zayıf halka kadar güçlüdür." },
   { t: "Daha çok değil, daha doğru içerik.", d: "İçerik sayısını takvim değil; hedef, bütçe ve üretim kapasitesi belirler. Sınırlı bütçede az ama güçlü içerik çoğu zaman daha fazla iş yapar." },
@@ -41,6 +66,7 @@ export default function SametSaglamPage() {
   return (
     <>
       <JsonLd data={profileJsonLd} />
+      <JsonLd data={faqJsonLd} />
       <JsonLd data={breadcrumbJsonLd([{ name: "Ana Sayfa", path: "/" }, { name: FOUNDER.name, path: FOUNDER.path }])} />
       <Navbar />
       <main id="icerik" tabIndex={-1}>
@@ -68,8 +94,9 @@ export default function SametSaglamPage() {
             </div>
             <p className="text-[#8a8a9a] text-[18px] leading-relaxed mb-8 max-w-[720px]">
               Ankara Siteler merkezli dijital reklam ajansı <Link href="/" className="text-white underline underline-offset-4">markaizi</Link>&apos;nin
-              kurucusu. İşletmelerin, özellikle mobilya sektörünün, reklamdan gerçekten müşteri ve satış almasını sağlayan
-              dijital pazarlama sistemleri kuruyor.
+              kurucusu; Ankara&apos;da sosyal medya uzmanı, Meta reklam uzmanı ve dijital pazarlama uzmanı. İşletmelerin,
+              özellikle mobilya sektörünün, reklamdan gerçekten müşteri ve satış almasını sağlayan dijital pazarlama
+              sistemleri kuruyor.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <a
@@ -81,6 +108,27 @@ export default function SametSaglamPage() {
                 WhatsApp&apos;tan Ulaşın
               </a>
               <Link href="/ucretsiz-analiz" className="btn btn-outline">Ücretsiz Analiz</Link>
+            </div>
+          </div>
+        </section>
+
+        <section className="pb-16" style={{ background: "var(--bg)" }}>
+          <div className="max-w-[900px] mx-auto px-6">
+            <h2 className="font-black text-[20px] mb-4">Kısaca Samet Sağlam</h2>
+            <dl className="rounded-2xl overflow-hidden" style={{ background: "var(--surface)", border: "1px solid var(--border)" }}>
+              {FACTS.map(([k, v], i) => (
+                <div key={k} className="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-1 sm:gap-4 px-5 py-3.5" style={i ? { borderTop: "1px solid var(--border)" } : undefined}>
+                  <dt className="text-[13px] font-semibold text-[#8a8a9a]">{k}</dt>
+                  <dd className="text-[14.5px] text-white">{v}</dd>
+                </div>
+              ))}
+            </dl>
+            <div className="flex flex-wrap gap-2 mt-5">
+              {FOUNDER_ROLES.map((r) => (
+                <Link key={r.path} href={r.path} className="text-[13.5px] font-semibold text-[#c084fc] px-4 py-2 rounded-full transition-all hover:bg-white/[0.06]" style={{ border: "1px solid rgba(168,85,247,0.3)" }}>
+                  Ankara {r.name} →
+                </Link>
+              ))}
             </div>
           </div>
         </section>
@@ -159,6 +207,10 @@ export default function SametSaglamPage() {
               ))}
             </div>
           </div>
+        </section>
+
+        <section className="py-16" style={{ background: "var(--bg-alt)" }}>
+          <ServiceFAQ faqs={FAQ} />
         </section>
 
         <section className="py-20" style={{ background: "var(--bg-alt)", borderTop: "1px solid var(--border)" }}>

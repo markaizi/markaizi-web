@@ -24,7 +24,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/reklam-hesabi-denetimi`,                  lastModified: new Date("2026-10-01"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE}/yapay-zeka-gorunurluk-olcumu`,           lastModified: new Date("2026-10-30"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE}/araclar/reklam-butcesi-hesaplayici`,      lastModified: new Date("2026-10-01"), changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE}/samet-saglam`,                           lastModified: SITE_UPDATED, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE}/samet-saglam`,                           lastModified: new Date("2026-11-29"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/ankara-sosyal-medya-uzmani`,             lastModified: new Date("2026-11-29"), changeFrequency: "monthly", priority: 0.85 },
+    { url: `${BASE}/ankara-meta-reklam-uzmani`,              lastModified: new Date("2026-11-29"), changeFrequency: "monthly", priority: 0.85 },
+    { url: `${BASE}/ankara-dijital-pazarlama-uzmani`,        lastModified: new Date("2026-11-29"), changeFrequency: "monthly", priority: 0.85 },
     { url: `${BASE}/sss`,                                    lastModified: new Date("2026-10-01"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE}/cv`,                                     lastModified: SITE_UPDATED, changeFrequency: "monthly", priority: 0.5 },
 
