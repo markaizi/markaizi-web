@@ -71,9 +71,14 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
-  // Meta (Facebook) İşletme Yöneticisi alan adı doğrulaması
+  // Meta (Facebook) İşletme Yöneticisi alan adı doğrulaması.
+  // Bing Webmaster Tools: en kolayı "Google Search Console'dan içe aktar" (etiket gerekmez). Etiketle doğrulamak
+  // istenirse Vercel'e NEXT_PUBLIC_BING_SITE_VERIFICATION ortam değişkeni eklenir (msvalidate.01 değeri).
   verification: {
-    other: { "facebook-domain-verification": "eal8vf1qo96yyamxtnj0kqowgpmq18" },
+    other: {
+      "facebook-domain-verification": "eal8vf1qo96yyamxtnj0kqowgpmq18",
+      ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION } : {}),
+    },
   },
 };
 

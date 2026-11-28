@@ -63,6 +63,7 @@ export default function Footer() {
                 { label: "Kayseri Mobilya Reklamı",      href: "/kayseri-mobilya-reklam-ajansi" },
                 { label: "İzmir Mobilya Reklamı",        href: "/izmir-mobilya-reklam-ajansi" },
                 { label: "Alitel Vaka Çalışması",        href: "/vaka-calismalari/alitel-mobilya" },
+                { label: "Tüm Vaka Çalışmaları",         href: "/vaka-calismalari" },
               ]}
             />
             <FooterCol

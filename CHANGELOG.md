@@ -2,13 +2,37 @@
 
 > **Bu dosya araçlar arası devir-teslim defteridir.** En üstteki sürüm = en son durum.
 > Kurallar ve şablon: [`AGENTS.md`](./AGENTS.md). Eski sürümler silinmez.
-> Güncel sürüm: **v4.2.0** (`package.json` ile aynı olmalı).
+> Güncel sürüm: **v4.3.0** (`package.json` ile aynı olmalı).
 
 ---
 
 > **Gizlilik notu (v3.10.0):** Bu repo herkese açıktır. Müşteri ücretleri, tahsilat tutarları, kişisel finans ve kişi adları
 > bu dosyaya **yazılmaz**. Rakamlı / isimli ayrıntılar yerelde, git'e girmeyen `docs/ozel/` klasöründe tutulur
 > (ör. `docs/ozel/CHANGELOG-OZEL-2026-11-23.md`); tek seferlik veri scriptleri `scripts/ozel/` altındadır.
+
+## v4.3.0 — 29 Kasım 2026 — Vaka altyapısı (Doğtaş/Kelebek taslakları), /vaka-calismalari, IndexNow
+**Araç:** Claude Code (Opus 5.5)  **Tür:** MINOR
+### Yapılanlar
+- `src/lib/vaka-data.ts`: vaka çalışmalarının tek kaynağı. `published: false` kayıtlar hiçbir yerde görünmez.
+  **Doğtaş bayisi** ve **Kelebek bayisi** vakaları TASLAK — firma adı, şehir, süre, hizmetler ve gerçek sonuçlar Samet'ten bekleniyor.
+- Yeni sayfalar: `/vaka-calismalari` (liste, CollectionPage şeması — önceden 404 idi) ve `/vaka-calismalari/[slug]`
+  (veriden üretilen vaka sayfası; Article yazarı kurucu, FAQPage, Breadcrumb).
+- Alitel: breadcrumb "Vaka Çalışmaları"na bağlandı, Article yazarı `founderRef`, publisher `ORG_ID`.
+- Doğruluk düzeltmesi: ana sayfa portföyünde ve mobilya sayfasındaki referans bandında "Doğtaş Mobilya / Kelebek Mobilya"
+  → "Doğtaş / Kelebek Bayisi" (müşteriler markanın kendisi değil bayileri; markanın resmi ajansıymış izlenimi verilmesin).
+- IndexNow: anahtar dosyası `public/083bcbd7423bd36e4ae0349ab71a467d.txt`, `npm run indexnow` (`scripts/indexnow.mjs`) —
+  deploy sonrası Bing/Yandex'e (ChatGPT ve Copilot aramasının beslendiği indeks) site haritasını bildirir.
+- Bing doğrulaması: `NEXT_PUBLIC_BING_SITE_VERIFICATION` ortam değişkeni verilirse `msvalidate.01` etiketi basılır
+  (önerilen yol yine de Bing Webmaster'da "Google Search Console'dan içe aktar").
+- Footer'a "Tüm Vaka Çalışmaları"; sitemap ve llms.txt vaka bölümü veriden besleniyor.
+### Doğrulama
+- `tsc` temiz, eslint temiz, `next build` başarılı (145 sayfa). Dev sunucusunda liste sayfası, taslağın 404 dönmesi,
+  taslak geçici yayına alındığında sayfanın çizilmesi, anahtar dosyası, sitemap ve "Bayisi" metinleri kontrol edildi.
+### Yarım kalanlar / Sıradaki (Samet)
+- Doğtaş ve Kelebek bayileri: firma adı + şehir, kaç yıl, hangi hizmetler, gerçek sonuç/rakam → taslakları doldurup yayına almak.
+- Deploy sonrası: Bing Webmaster Tools'ta siteyi GSC'den içe aktarmak, ardından `npm run indexnow`.
+
+---
 
 ## v4.2.0 — 29 Kasım 2026 — Kişisel marka: Samet Sağlam uzman sayfaları ve kişi şeması
 **Araç:** Claude Code (Opus 5.5)  **Tür:** MINOR

@@ -185,7 +185,7 @@ export default function MobilyaReklamAjansiPage() {
               Güvenen mobilya markalarından bazıları
             </p>
             <div className="flex flex-wrap justify-center gap-x-10 gap-y-4">
-              {["İstikbal Alitel", "İstikbal Ahenk", "Doğtaş Mobilya", "Kelebek Mobilya", "Sarsılmaz Mobilya", "Özçalık Dizayn"].map((m) => (
+              {["İstikbal Alitel", "İstikbal Ahenk", "Doğtaş Bayisi", "Kelebek Bayisi", "Sarsılmaz Mobilya", "Özçalık Dizayn"].map((m) => (
                 <span key={m} className="text-[17px] font-black text-white/30">{m}</span>
               ))}
             </div>
